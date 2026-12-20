@@ -1,0 +1,58 @@
+[
+    {
+        "memory_1_id": 4,
+        "memory_1_title": "Completed MCP time-travel integration",
+        "memory_2_id": 3,
+        "memory_2_title": "Completed MCP time-travel integration",
+        "similarity": 89.17,
+        "classification": "Semantic duplicate",
+        "llm_recommendation": "Keep one",
+        "llm_reason": "Both memories describe the same information.",
+        "human_decision": "preserve_both",
+        "keep_memory_id": null,
+        "other_memory_id": null,
+        "status": "reviewed"
+    },
+    {
+        "memory_1_id": 11,
+        "memory_1_title": "Learned to Build an AI Agent",
+        "memory_2_id": 6,
+        "memory_2_title": "I learned LangGraph and practiced AI agents today.",
+        "similarity": 81.33,
+        "classification": "Semantic duplicate",
+        "llm_recommendation": "Keep one",
+        "llm_reason": "Both memories describe the same information about learning LangGraph and AI agents, albeit with different wording.",
+        "human_decision": "preserve_both",
+        "keep_memory_id": null,
+        "other_memory_id": null,
+        "status": "reviewed"
+    },
+    {
+        "memory_1_id": 9,
+        "memory_1_title": "Completion of Digital Time Machine AI Project",
+        "memory_2_id": 3,
+        "memory_2_title": "Completed MCP time-travel integration",
+        "similarity": 68.08,
+        "classification": "Related memory",
+        "llm_recommendation": "Preserve both",
+        "llm_reason": "Both memories pertain to the Digital Time Machine AI project but describe different achievements.",
+        "human_decision": "preserve_both",
+        "keep_memory_id": null,
+        "other_memory_id": null,
+        "status": "reviewed"
+    },
+    {
+        "memory_1_id": 9,
+        "memory_1_title": "Completion of Digital Time Machine AI Project",
+        "memory_2_id": 8,
+        "memory_2_title": "I successfully completed my Digital Time Machine project.",
+        "similarity": 66.84,
+        "classification": "Semantic duplicate",
+        "llm_recommendation": "Keep one",
+        "llm_reason": "Both memories describe the same information about the completion of the Digital Time Machine project, albeit with different wording and details.",
+        "human_decision": "preserve_both",
+        "keep_memory_id": null,
+        "other_memory_id": null,
+        "status": "reviewed"
+    }
+]

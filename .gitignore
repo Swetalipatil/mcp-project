@@ -1,0 +1,12 @@
+﻿.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.pyc
+database/*.db
+database/*.db-journal
+rag/vectorstore/
+logs/
+*.log
+.vscode/

@@ -1,0 +1,57 @@
+# Generative AI and RAG Notes
+
+## 1. What is Generative AI?
+
+Generative AI is a type of artificial intelligence that creates new content such as text, images, audio, video, and code.
+
+Examples:
+- ChatGPT
+- Image generation tools
+- Code generation assistants
+
+## 2. What is an LLM?
+
+LLM stands for Large Language Model.
+
+An LLM is trained on large amounts of text data. It understands text patterns and generates responses based on user prompts.
+
+Examples: GPT, Claude, Gemini.
+
+## 3. What are embeddings?
+
+Embeddings are numerical representations of text.
+
+They convert words, sentences, or documents into vectors (lists of numbers).
+
+Similar meanings generally have similar vector representations.
+
+## 4. What is RAG?
+
+RAG stands for Retrieval-Augmented Generation.
+
+RAG combines information retrieval with language model generation.
+
+RAG pipeline:
+1. Load documents.
+2. Extract text.
+3. Split text into chunks.
+4. Generate embeddings.
+5. Store embeddings in ChromaDB.
+6. Retrieve relevant chunks.
+7. Generate an answer using an LLM.
+
+## 5. What is ChromaDB?
+
+ChromaDB is a vector database.
+
+It stores embeddings, document text, and metadata. It helps retrieve relevant information using similarity search.
+
+## 6. What is chunking?
+
+Chunking means splitting large documents into smaller pieces.
+
+Chunking helps a RAG system retrieve relevant information more accurately.
+
+## 7. What is a retriever?
+
+A retriever searches the vector database and returns the most relevant document chunks for a user's question.

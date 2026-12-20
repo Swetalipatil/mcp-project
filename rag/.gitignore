@@ -1,0 +1,30 @@
+
+# API keys and secrets
+.env
+.env.*
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Database files
+database/*.db
+database/*.db-journal
+database/*.sqlite
+database/*.sqlite3
+
+# ChromaDB
+rag/vectorstore/
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+
+# Cache
+.pytest_cache/
+
